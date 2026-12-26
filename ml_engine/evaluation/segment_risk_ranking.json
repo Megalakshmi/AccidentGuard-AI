@@ -1,0 +1,850 @@
+[
+  {
+    "segment_label": "495-500 km",
+    "chainage_start_km": 495,
+    "historical_accident_count": 261,
+    "relative_risk_score": 100.0,
+    "risk_level": "CRITICAL",
+    "avg_severity_code": 2.46
+  },
+  {
+    "segment_label": "490-495 km",
+    "chainage_start_km": 490,
+    "historical_accident_count": 206,
+    "relative_risk_score": 78.93,
+    "risk_level": "CRITICAL",
+    "avg_severity_code": 2.35
+  },
+  {
+    "segment_label": "500-505 km",
+    "chainage_start_km": 500,
+    "historical_accident_count": 129,
+    "relative_risk_score": 49.43,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.6
+  },
+  {
+    "segment_label": "185-190 km",
+    "chainage_start_km": 185,
+    "historical_accident_count": 119,
+    "relative_risk_score": 45.59,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.66
+  },
+  {
+    "segment_label": "175-180 km",
+    "chainage_start_km": 175,
+    "historical_accident_count": 119,
+    "relative_risk_score": 45.59,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.82
+  },
+  {
+    "segment_label": "485-490 km",
+    "chainage_start_km": 485,
+    "historical_accident_count": 110,
+    "relative_risk_score": 42.15,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.36
+  },
+  {
+    "segment_label": "225-230 km",
+    "chainage_start_km": 225,
+    "historical_accident_count": 109,
+    "relative_risk_score": 41.76,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.72
+  },
+  {
+    "segment_label": "505-510 km",
+    "chainage_start_km": 505,
+    "historical_accident_count": 105,
+    "relative_risk_score": 40.23,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.52
+  },
+  {
+    "segment_label": "210-215 km",
+    "chainage_start_km": 210,
+    "historical_accident_count": 93,
+    "relative_risk_score": 35.63,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.78
+  },
+  {
+    "segment_label": "220-225 km",
+    "chainage_start_km": 220,
+    "historical_accident_count": 93,
+    "relative_risk_score": 35.63,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.74
+  },
+  {
+    "segment_label": "240-245 km",
+    "chainage_start_km": 240,
+    "historical_accident_count": 93,
+    "relative_risk_score": 35.63,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.91
+  },
+  {
+    "segment_label": "430-435 km",
+    "chainage_start_km": 430,
+    "historical_accident_count": 93,
+    "relative_risk_score": 35.63,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.38
+  },
+  {
+    "segment_label": "235-240 km",
+    "chainage_start_km": 235,
+    "historical_accident_count": 92,
+    "relative_risk_score": 35.25,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.66
+  },
+  {
+    "segment_label": "450-455 km",
+    "chainage_start_km": 450,
+    "historical_accident_count": 85,
+    "relative_risk_score": 32.57,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.73
+  },
+  {
+    "segment_label": "230-235 km",
+    "chainage_start_km": 230,
+    "historical_accident_count": 81,
+    "relative_risk_score": 31.03,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.77
+  },
+  {
+    "segment_label": "215-220 km",
+    "chainage_start_km": 215,
+    "historical_accident_count": 79,
+    "relative_risk_score": 30.27,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.85
+  },
+  {
+    "segment_label": "180-185 km",
+    "chainage_start_km": 180,
+    "historical_accident_count": 78,
+    "relative_risk_score": 29.89,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.77
+  },
+  {
+    "segment_label": "425-430 km",
+    "chainage_start_km": 425,
+    "historical_accident_count": 78,
+    "relative_risk_score": 29.89,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.23
+  },
+  {
+    "segment_label": "465-470 km",
+    "chainage_start_km": 465,
+    "historical_accident_count": 73,
+    "relative_risk_score": 27.97,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.47
+  },
+  {
+    "segment_label": "165-170 km",
+    "chainage_start_km": 165,
+    "historical_accident_count": 72,
+    "relative_risk_score": 27.59,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.74
+  },
+  {
+    "segment_label": "480-485 km",
+    "chainage_start_km": 480,
+    "historical_accident_count": 71,
+    "relative_risk_score": 27.2,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.58
+  },
+  {
+    "segment_label": "435-440 km",
+    "chainage_start_km": 435,
+    "historical_accident_count": 70,
+    "relative_risk_score": 26.82,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.69
+  },
+  {
+    "segment_label": "200-205 km",
+    "chainage_start_km": 200,
+    "historical_accident_count": 66,
+    "relative_risk_score": 25.29,
+    "risk_level": "MODERATE",
+    "avg_severity_code": 2.95
+  },
+  {
+    "segment_label": "195-200 km",
+    "chainage_start_km": 195,
+    "historical_accident_count": 63,
+    "relative_risk_score": 24.14,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.92
+  },
+  {
+    "segment_label": "420-425 km",
+    "chainage_start_km": 420,
+    "historical_accident_count": 62,
+    "relative_risk_score": 23.75,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.65
+  },
+  {
+    "segment_label": "475-480 km",
+    "chainage_start_km": 475,
+    "historical_accident_count": 62,
+    "relative_risk_score": 23.75,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.61
+  },
+  {
+    "segment_label": "170-175 km",
+    "chainage_start_km": 170,
+    "historical_accident_count": 58,
+    "relative_risk_score": 22.22,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.41
+  },
+  {
+    "segment_label": "155-160 km",
+    "chainage_start_km": 155,
+    "historical_accident_count": 58,
+    "relative_risk_score": 22.22,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.66
+  },
+  {
+    "segment_label": "190-195 km",
+    "chainage_start_km": 190,
+    "historical_accident_count": 58,
+    "relative_risk_score": 22.22,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.95
+  },
+  {
+    "segment_label": "510-515 km",
+    "chainage_start_km": 510,
+    "historical_accident_count": 57,
+    "relative_risk_score": 21.84,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.42
+  },
+  {
+    "segment_label": "150-155 km",
+    "chainage_start_km": 150,
+    "historical_accident_count": 57,
+    "relative_risk_score": 21.84,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.72
+  },
+  {
+    "segment_label": "205-210 km",
+    "chainage_start_km": 205,
+    "historical_accident_count": 56,
+    "relative_risk_score": 21.46,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.88
+  },
+  {
+    "segment_label": "410-415 km",
+    "chainage_start_km": 410,
+    "historical_accident_count": 56,
+    "relative_risk_score": 21.46,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.89
+  },
+  {
+    "segment_label": "245-250 km",
+    "chainage_start_km": 245,
+    "historical_accident_count": 53,
+    "relative_risk_score": 20.31,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.06
+  },
+  {
+    "segment_label": "460-465 km",
+    "chainage_start_km": 460,
+    "historical_accident_count": 49,
+    "relative_risk_score": 18.77,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.47
+  },
+  {
+    "segment_label": "470-475 km",
+    "chainage_start_km": 470,
+    "historical_accident_count": 48,
+    "relative_risk_score": 18.39,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.52
+  },
+  {
+    "segment_label": "415-420 km",
+    "chainage_start_km": 415,
+    "historical_accident_count": 46,
+    "relative_risk_score": 17.62,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.5
+  },
+  {
+    "segment_label": "160-165 km",
+    "chainage_start_km": 160,
+    "historical_accident_count": 45,
+    "relative_risk_score": 17.24,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.8
+  },
+  {
+    "segment_label": "135-140 km",
+    "chainage_start_km": 135,
+    "historical_accident_count": 44,
+    "relative_risk_score": 16.86,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.68
+  },
+  {
+    "segment_label": "455-460 km",
+    "chainage_start_km": 455,
+    "historical_accident_count": 44,
+    "relative_risk_score": 16.86,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.52
+  },
+  {
+    "segment_label": "400-405 km",
+    "chainage_start_km": 400,
+    "historical_accident_count": 43,
+    "relative_risk_score": 16.48,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.72
+  },
+  {
+    "segment_label": "35-40 km",
+    "chainage_start_km": 35,
+    "historical_accident_count": 42,
+    "relative_risk_score": 16.09,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.69
+  },
+  {
+    "segment_label": "15-20 km",
+    "chainage_start_km": 15,
+    "historical_accident_count": 36,
+    "relative_risk_score": 13.79,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.61
+  },
+  {
+    "segment_label": "405-410 km",
+    "chainage_start_km": 405,
+    "historical_accident_count": 34,
+    "relative_risk_score": 13.03,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.5
+  },
+  {
+    "segment_label": "20-25 km",
+    "chainage_start_km": 20,
+    "historical_accident_count": 33,
+    "relative_risk_score": 12.64,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.48
+  },
+  {
+    "segment_label": "440-445 km",
+    "chainage_start_km": 440,
+    "historical_accident_count": 31,
+    "relative_risk_score": 11.88,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.81
+  },
+  {
+    "segment_label": "445-450 km",
+    "chainage_start_km": 445,
+    "historical_accident_count": 30,
+    "relative_risk_score": 11.49,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.77
+  },
+  {
+    "segment_label": "40-45 km",
+    "chainage_start_km": 40,
+    "historical_accident_count": 27,
+    "relative_risk_score": 10.34,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.33
+  },
+  {
+    "segment_label": "25-30 km",
+    "chainage_start_km": 25,
+    "historical_accident_count": 26,
+    "relative_risk_score": 9.96,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.69
+  },
+  {
+    "segment_label": "10-15 km",
+    "chainage_start_km": 10,
+    "historical_accident_count": 26,
+    "relative_risk_score": 9.96,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.85
+  },
+  {
+    "segment_label": "140-145 km",
+    "chainage_start_km": 140,
+    "historical_accident_count": 25,
+    "relative_risk_score": 9.58,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.96
+  },
+  {
+    "segment_label": "45-50 km",
+    "chainage_start_km": 45,
+    "historical_accident_count": 24,
+    "relative_risk_score": 9.2,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.25
+  },
+  {
+    "segment_label": "55-60 km",
+    "chainage_start_km": 55,
+    "historical_accident_count": 22,
+    "relative_risk_score": 8.43,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.09
+  },
+  {
+    "segment_label": "30-35 km",
+    "chainage_start_km": 30,
+    "historical_accident_count": 20,
+    "relative_risk_score": 7.66,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.7
+  },
+  {
+    "segment_label": "120-125 km",
+    "chainage_start_km": 120,
+    "historical_accident_count": 18,
+    "relative_risk_score": 6.9,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "125-130 km",
+    "chainage_start_km": 125,
+    "historical_accident_count": 18,
+    "relative_risk_score": 6.9,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.78
+  },
+  {
+    "segment_label": "250-255 km",
+    "chainage_start_km": 250,
+    "historical_accident_count": 18,
+    "relative_risk_score": 6.9,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.78
+  },
+  {
+    "segment_label": "520-525 km",
+    "chainage_start_km": 520,
+    "historical_accident_count": 16,
+    "relative_risk_score": 6.13,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.19
+  },
+  {
+    "segment_label": "50-55 km",
+    "chainage_start_km": 50,
+    "historical_accident_count": 16,
+    "relative_risk_score": 6.13,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.5
+  },
+  {
+    "segment_label": "130-135 km",
+    "chainage_start_km": 130,
+    "historical_accident_count": 16,
+    "relative_risk_score": 6.13,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.94
+  },
+  {
+    "segment_label": "115-120 km",
+    "chainage_start_km": 115,
+    "historical_accident_count": 16,
+    "relative_risk_score": 6.13,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "515-520 km",
+    "chainage_start_km": 515,
+    "historical_accident_count": 15,
+    "relative_risk_score": 5.75,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.47
+  },
+  {
+    "segment_label": "110-115 km",
+    "chainage_start_km": 110,
+    "historical_accident_count": 15,
+    "relative_risk_score": 5.75,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.27
+  },
+  {
+    "segment_label": "105-110 km",
+    "chainage_start_km": 105,
+    "historical_accident_count": 15,
+    "relative_risk_score": 5.75,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.33
+  },
+  {
+    "segment_label": "5-10 km",
+    "chainage_start_km": 5,
+    "historical_accident_count": 12,
+    "relative_risk_score": 4.6,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.08
+  },
+  {
+    "segment_label": "680-685 km",
+    "chainage_start_km": 680,
+    "historical_accident_count": 11,
+    "relative_risk_score": 4.21,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.45
+  },
+  {
+    "segment_label": "60-65 km",
+    "chainage_start_km": 60,
+    "historical_accident_count": 10,
+    "relative_risk_score": 3.83,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.7
+  },
+  {
+    "segment_label": "100-105 km",
+    "chainage_start_km": 100,
+    "historical_accident_count": 10,
+    "relative_risk_score": 3.83,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "70-75 km",
+    "chainage_start_km": 70,
+    "historical_accident_count": 9,
+    "relative_risk_score": 3.45,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.11
+  },
+  {
+    "segment_label": "255-260 km",
+    "chainage_start_km": 255,
+    "historical_accident_count": 8,
+    "relative_risk_score": 3.07,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.88
+  },
+  {
+    "segment_label": "260-265 km",
+    "chainage_start_km": 260,
+    "historical_accident_count": 8,
+    "relative_risk_score": 3.07,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.12
+  },
+  {
+    "segment_label": "700-705 km",
+    "chainage_start_km": 700,
+    "historical_accident_count": 7,
+    "relative_risk_score": 2.68,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.29
+  },
+  {
+    "segment_label": "75-80 km",
+    "chainage_start_km": 75,
+    "historical_accident_count": 7,
+    "relative_risk_score": 2.68,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "0-5 km",
+    "chainage_start_km": 0,
+    "historical_accident_count": 7,
+    "relative_risk_score": 2.68,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.43
+  },
+  {
+    "segment_label": "320-325 km",
+    "chainage_start_km": 320,
+    "historical_accident_count": 6,
+    "relative_risk_score": 2.3,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.17
+  },
+  {
+    "segment_label": "665-670 km",
+    "chainage_start_km": 665,
+    "historical_accident_count": 5,
+    "relative_risk_score": 1.92,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.2
+  },
+  {
+    "segment_label": "675-680 km",
+    "chainage_start_km": 675,
+    "historical_accident_count": 5,
+    "relative_risk_score": 1.92,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.6
+  },
+  {
+    "segment_label": "690-695 km",
+    "chainage_start_km": 690,
+    "historical_accident_count": 5,
+    "relative_risk_score": 1.92,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.2
+  },
+  {
+    "segment_label": "270-275 km",
+    "chainage_start_km": 270,
+    "historical_accident_count": 5,
+    "relative_risk_score": 1.92,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "65-70 km",
+    "chainage_start_km": 65,
+    "historical_accident_count": 5,
+    "relative_risk_score": 1.92,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.4
+  },
+  {
+    "segment_label": "280-285 km",
+    "chainage_start_km": 280,
+    "historical_accident_count": 5,
+    "relative_risk_score": 1.92,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.2
+  },
+  {
+    "segment_label": "395-400 km",
+    "chainage_start_km": 395,
+    "historical_accident_count": 5,
+    "relative_risk_score": 1.92,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "90-95 km",
+    "chainage_start_km": 90,
+    "historical_accident_count": 4,
+    "relative_risk_score": 1.53,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "275-280 km",
+    "chainage_start_km": 275,
+    "historical_accident_count": 4,
+    "relative_risk_score": 1.53,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.5
+  },
+  {
+    "segment_label": "85-90 km",
+    "chainage_start_km": 85,
+    "historical_accident_count": 3,
+    "relative_risk_score": 1.15,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "95-100 km",
+    "chainage_start_km": 95,
+    "historical_accident_count": 3,
+    "relative_risk_score": 1.15,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "145-150 km",
+    "chainage_start_km": 145,
+    "historical_accident_count": 3,
+    "relative_risk_score": 1.15,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.33
+  },
+  {
+    "segment_label": "80-85 km",
+    "chainage_start_km": 80,
+    "historical_accident_count": 3,
+    "relative_risk_score": 1.15,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "705-710 km",
+    "chainage_start_km": 705,
+    "historical_accident_count": 3,
+    "relative_risk_score": 1.15,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.33
+  },
+  {
+    "segment_label": "670-675 km",
+    "chainage_start_km": 670,
+    "historical_accident_count": 3,
+    "relative_risk_score": 1.15,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "740-745 km",
+    "chainage_start_km": 740,
+    "historical_accident_count": 3,
+    "relative_risk_score": 1.15,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.67
+  },
+  {
+    "segment_label": "710-715 km",
+    "chainage_start_km": 710,
+    "historical_accident_count": 3,
+    "relative_risk_score": 1.15,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.33
+  },
+  {
+    "segment_label": "660-665 km",
+    "chainage_start_km": 660,
+    "historical_accident_count": 2,
+    "relative_risk_score": 0.77,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "265-270 km",
+    "chainage_start_km": 265,
+    "historical_accident_count": 2,
+    "relative_risk_score": 0.77,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.5
+  },
+  {
+    "segment_label": "735-740 km",
+    "chainage_start_km": 735,
+    "historical_accident_count": 2,
+    "relative_risk_score": 0.77,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "715-720 km",
+    "chainage_start_km": 715,
+    "historical_accident_count": 2,
+    "relative_risk_score": 0.77,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "380-385 km",
+    "chainage_start_km": 380,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "385-390 km",
+    "chainage_start_km": 385,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 1.0
+  },
+  {
+    "segment_label": "345-350 km",
+    "chainage_start_km": 345,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "655-660 km",
+    "chainage_start_km": 655,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 1.0
+  },
+  {
+    "segment_label": "570-575 km",
+    "chainage_start_km": 570,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 3.0
+  },
+  {
+    "segment_label": "650-655 km",
+    "chainage_start_km": 650,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "695-700 km",
+    "chainage_start_km": 695,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 1.0
+  },
+  {
+    "segment_label": "685-690 km",
+    "chainage_start_km": 685,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "730-735 km",
+    "chainage_start_km": 730,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  },
+  {
+    "segment_label": "720-725 km",
+    "chainage_start_km": 720,
+    "historical_accident_count": 1,
+    "relative_risk_score": 0.38,
+    "risk_level": "LOW",
+    "avg_severity_code": 2.0
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "method": "Highway Chainage-Based Hotspot Detection (No GPS Coordinates)",
+  "valid_records": 2,
+  "invalid_chainage_dropped": 3,
+  "dbscan_params": {
+    "eps_km": 2.0,
+    "min_samples": 2
+  },
+  "dbscan_noise_records": 0,
+  "dbscan_clusters": [
+    {
+      "cluster_id": 0,
+      "chainage_start_km": 120.5,
+      "chainage_end_km": 121.0,
+      "center_km": 120.75,
+      "accident_count": 2,
+      "relative_risk_score": 100.0,
+      "risk_category": "CRITICAL"
+    }
+  ],
+  "kmeans_params": {
+    "k_clusters": 2
+  },
+  "kmeans_clusters": [
+    {
+      "cluster_id": 0,
+      "chainage_start_km": 120.5,
+      "chainage_end_km": 120.5,
+      "center_km": 120.5,
+      "accident_count": 1,
+      "relative_risk_score": 100.0,
+      "risk_category": "CRITICAL"
+    },
+    {
+      "cluster_id": 1,
+      "chainage_start_km": 121.0,
+      "chainage_end_km": 121.0,
+      "center_km": 121.0,
+      "accident_count": 1,
+      "relative_risk_score": 100.0,
+      "risk_category": "CRITICAL"
+    }
+  ],
+  "top_10_segments": [
+    {
+      "segment_label": "120-125 km",
+      "accident_count": 2
+    }
+  ]
+}

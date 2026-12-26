@@ -1,0 +1,1392 @@
+{
+  "chennai": {
+    "rows": 28,
+    "year_range": [
+      1998,
+      2025
+    ],
+    "total_accidents_sum": 165289,
+    "total_fatal_killed": 23864,
+    "trends": [
+      {
+        "year": 1998,
+        "total_accidents": 5203,
+        "fatal_accidents": 561,
+        "fatal_killed": 724,
+        "grievous_accidents": 1832,
+        "minor_accidents": 1928
+      },
+      {
+        "year": 1999,
+        "total_accidents": 4644,
+        "fatal_accidents": 575,
+        "fatal_killed": 681,
+        "grievous_accidents": 87,
+        "minor_accidents": 3558
+      },
+      {
+        "year": 2000,
+        "total_accidents": 5166,
+        "fatal_accidents": 574,
+        "fatal_killed": 590,
+        "grievous_accidents": 58,
+        "minor_accidents": 3956
+      },
+      {
+        "year": 2001,
+        "total_accidents": 5242,
+        "fatal_accidents": 611,
+        "fatal_killed": 638,
+        "grievous_accidents": 125,
+        "minor_accidents": 3822
+      },
+      {
+        "year": 2002,
+        "total_accidents": 3635,
+        "fatal_accidents": 461,
+        "fatal_killed": 474,
+        "grievous_accidents": 212,
+        "minor_accidents": 2792
+      },
+      {
+        "year": 2003,
+        "total_accidents": 4202,
+        "fatal_accidents": 509,
+        "fatal_killed": 529,
+        "grievous_accidents": 217,
+        "minor_accidents": 3274
+      },
+      {
+        "year": 2004,
+        "total_accidents": 4873,
+        "fatal_accidents": 560,
+        "fatal_killed": 575,
+        "grievous_accidents": 246,
+        "minor_accidents": 3750
+      },
+      {
+        "year": 2005,
+        "total_accidents": 4896,
+        "fatal_accidents": 550,
+        "fatal_killed": 561,
+        "grievous_accidents": 435,
+        "minor_accidents": 3712
+      },
+      {
+        "year": 2006,
+        "total_accidents": 5817,
+        "fatal_accidents": 1082,
+        "fatal_killed": 1106,
+        "grievous_accidents": 112,
+        "minor_accidents": 4336
+      },
+      {
+        "year": 2007,
+        "total_accidents": 7570,
+        "fatal_accidents": 1110,
+        "fatal_killed": 1146,
+        "grievous_accidents": 1564,
+        "minor_accidents": 4367
+      },
+      {
+        "year": 2008,
+        "total_accidents": 6823,
+        "fatal_accidents": 859,
+        "fatal_killed": 888,
+        "grievous_accidents": 66,
+        "minor_accidents": 4296
+      },
+      {
+        "year": 2009,
+        "total_accidents": 5060,
+        "fatal_accidents": 582,
+        "fatal_killed": 598,
+        "grievous_accidents": 121,
+        "minor_accidents": 3504
+      },
+      {
+        "year": 2010,
+        "total_accidents": 5133,
+        "fatal_accidents": 604,
+        "fatal_killed": 621,
+        "grievous_accidents": 1470,
+        "minor_accidents": 2227
+      },
+      {
+        "year": 2011,
+        "total_accidents": 6566,
+        "fatal_accidents": 906,
+        "fatal_killed": 929,
+        "grievous_accidents": 271,
+        "minor_accidents": 4513
+      },
+      {
+        "year": 2012,
+        "total_accidents": 9663,
+        "fatal_accidents": 1367,
+        "fatal_killed": 1401,
+        "grievous_accidents": 611,
+        "minor_accidents": 6581
+      },
+      {
+        "year": 2013,
+        "total_accidents": 9710,
+        "fatal_accidents": 1215,
+        "fatal_killed": 1247,
+        "grievous_accidents": 741,
+        "minor_accidents": 6858
+      },
+      {
+        "year": 2014,
+        "total_accidents": 9465,
+        "fatal_accidents": 1020,
+        "fatal_killed": 1046,
+        "grievous_accidents": 1139,
+        "minor_accidents": 6551
+      },
+      {
+        "year": 2015,
+        "total_accidents": 7328,
+        "fatal_accidents": 859,
+        "fatal_killed": 886,
+        "grievous_accidents": 2949,
+        "minor_accidents": 3196
+      },
+      {
+        "year": 2016,
+        "total_accidents": 7486,
+        "fatal_accidents": 1155,
+        "fatal_killed": 1183,
+        "grievous_accidents": 1888,
+        "minor_accidents": 4162
+      },
+      {
+        "year": 2017,
+        "total_accidents": 7721,
+        "fatal_accidents": 1352,
+        "fatal_killed": 1382,
+        "grievous_accidents": 4279,
+        "minor_accidents": 1574
+      },
+      {
+        "year": 2018,
+        "total_accidents": 7806,
+        "fatal_accidents": 1336,
+        "fatal_killed": 1371,
+        "grievous_accidents": 4332,
+        "minor_accidents": 1759
+      },
+      {
+        "year": 2019,
+        "total_accidents": 6881,
+        "fatal_accidents": 1290,
+        "fatal_killed": 1324,
+        "grievous_accidents": 3573,
+        "minor_accidents": 1663
+      },
+      {
+        "year": 2020,
+        "total_accidents": 4390,
+        "fatal_accidents": 886,
+        "fatal_killed": 911,
+        "grievous_accidents": 2304,
+        "minor_accidents": 1026
+      },
+      {
+        "year": 2021,
+        "total_accidents": 5035,
+        "fatal_accidents": 976,
+        "fatal_killed": 999,
+        "grievous_accidents": 2450,
+        "minor_accidents": 1433
+      },
+      {
+        "year": 2022,
+        "total_accidents": 3453,
+        "fatal_accidents": 499,
+        "fatal_killed": 507,
+        "grievous_accidents": 1390,
+        "minor_accidents": 1413
+      },
+      {
+        "year": 2023,
+        "total_accidents": 3654,
+        "fatal_accidents": 499,
+        "fatal_killed": 504,
+        "grievous_accidents": 1933,
+        "minor_accidents": 1015
+      },
+      {
+        "year": 2024,
+        "total_accidents": 3763,
+        "fatal_accidents": 533,
+        "fatal_killed": 543,
+        "grievous_accidents": 2169,
+        "minor_accidents": 919
+      },
+      {
+        "year": 2025,
+        "total_accidents": 4104,
+        "fatal_accidents": 493,
+        "fatal_killed": 500,
+        "grievous_accidents": 1302,
+        "minor_accidents": 2173
+      }
+    ]
+  },
+  "tamil_nadu": {
+    "rows": 33,
+    "year_range": [
+      1993,
+      2025
+    ],
+    "total_accidents_sum": 1884967,
+    "total_persons_killed": 436007,
+    "trends": [
+      {
+        "year": 1993,
+        "total_accidents": 34925,
+        "fatal_accidents": 6528,
+        "persons_killed": 7349,
+        "persons_injured": 5100
+      },
+      {
+        "year": 1994,
+        "total_accidents": 37037,
+        "fatal_accidents": 7027,
+        "persons_killed": 7798,
+        "persons_injured": 6091
+      },
+      {
+        "year": 1995,
+        "total_accidents": 41685,
+        "fatal_accidents": 7974,
+        "persons_killed": 8773,
+        "persons_injured": 6380
+      },
+      {
+        "year": 1996,
+        "total_accidents": 42197,
+        "fatal_accidents": 8079,
+        "persons_killed": 9028,
+        "persons_injured": 7383
+      },
+      {
+        "year": 1997,
+        "total_accidents": 44203,
+        "fatal_accidents": 7947,
+        "persons_killed": 8755,
+        "persons_injured": 6567
+      },
+      {
+        "year": 1998,
+        "total_accidents": 46723,
+        "fatal_accidents": 8510,
+        "persons_killed": 9801,
+        "persons_injured": 8525
+      },
+      {
+        "year": 1999,
+        "total_accidents": 48086,
+        "fatal_accidents": 8734,
+        "persons_killed": 9653,
+        "persons_injured": 7287
+      },
+      {
+        "year": 2000,
+        "total_accidents": 48923,
+        "fatal_accidents": 8269,
+        "persons_killed": 9300,
+        "persons_injured": 8496
+      },
+      {
+        "year": 2001,
+        "total_accidents": 51978,
+        "fatal_accidents": 8579,
+        "persons_killed": 9571,
+        "persons_injured": 8354
+      },
+      {
+        "year": 2002,
+        "total_accidents": 53503,
+        "fatal_accidents": 9012,
+        "persons_killed": 9939,
+        "persons_injured": 8697
+      },
+      {
+        "year": 2003,
+        "total_accidents": 51025,
+        "fatal_accidents": 8393,
+        "persons_killed": 9275,
+        "persons_injured": 8557
+      },
+      {
+        "year": 2004,
+        "total_accidents": 52508,
+        "fatal_accidents": 8733,
+        "persons_killed": 9507,
+        "persons_injured": 7642
+      },
+      {
+        "year": 2005,
+        "total_accidents": 53878,
+        "fatal_accidents": 8844,
+        "persons_killed": 9760,
+        "persons_injured": 7815
+      },
+      {
+        "year": 2006,
+        "total_accidents": 55145,
+        "fatal_accidents": 10055,
+        "persons_killed": 11009,
+        "persons_injured": 6833
+      },
+      {
+        "year": 2007,
+        "total_accidents": 59140,
+        "fatal_accidents": 11034,
+        "persons_killed": 12036,
+        "persons_injured": 6873
+      },
+      {
+        "year": 2008,
+        "total_accidents": 60409,
+        "fatal_accidents": 11813,
+        "persons_killed": 12784,
+        "persons_injured": 6696
+      },
+      {
+        "year": 2009,
+        "total_accidents": 60794,
+        "fatal_accidents": 12727,
+        "persons_killed": 13746,
+        "persons_injured": 6721
+      },
+      {
+        "year": 2010,
+        "total_accidents": 64996,
+        "fatal_accidents": 14241,
+        "persons_killed": 15409,
+        "persons_injured": 6844
+      },
+      {
+        "year": 2011,
+        "total_accidents": 65873,
+        "fatal_accidents": 14359,
+        "persons_killed": 15422,
+        "persons_injured": 6573
+      },
+      {
+        "year": 2012,
+        "total_accidents": 67757,
+        "fatal_accidents": 15072,
+        "persons_killed": 16175,
+        "persons_injured": 6972
+      },
+      {
+        "year": 2013,
+        "total_accidents": 66238,
+        "fatal_accidents": 14504,
+        "persons_killed": 15563,
+        "persons_injured": 6513
+      },
+      {
+        "year": 2014,
+        "total_accidents": 67250,
+        "fatal_accidents": 14165,
+        "persons_killed": 15190,
+        "persons_injured": 7381
+      },
+      {
+        "year": 2015,
+        "total_accidents": 67250,
+        "fatal_accidents": 14524,
+        "persons_killed": 15642,
+        "persons_injured": 9400
+      },
+      {
+        "year": 2016,
+        "total_accidents": 71431,
+        "fatal_accidents": 16092,
+        "persons_killed": 17218,
+        "persons_injured": 8421
+      },
+      {
+        "year": 2017,
+        "total_accidents": 66763,
+        "fatal_accidents": 16899,
+        "persons_killed": 17918,
+        "persons_injured": 35488
+      },
+      {
+        "year": 2018,
+        "total_accidents": 67279,
+        "fatal_accidents": 17387,
+        "persons_killed": 18392,
+        "persons_injured": 37664
+      },
+      {
+        "year": 2019,
+        "total_accidents": 62685,
+        "fatal_accidents": 17196,
+        "persons_killed": 18129,
+        "persons_injured": 34181
+      },
+      {
+        "year": 2020,
+        "total_accidents": 49844,
+        "fatal_accidents": 13868,
+        "persons_killed": 14527,
+        "persons_injured": 22593
+      },
+      {
+        "year": 2021,
+        "total_accidents": 55682,
+        "fatal_accidents": 14747,
+        "persons_killed": 15384,
+        "persons_injured": 23143
+      },
+      {
+        "year": 2022,
+        "total_accidents": 64105,
+        "fatal_accidents": 17080,
+        "persons_killed": 17884,
+        "persons_injured": 22732
+      },
+      {
+        "year": 2023,
+        "total_accidents": 67213,
+        "fatal_accidents": 17526,
+        "persons_killed": 18347,
+        "persons_injured": 26371
+      },
+      {
+        "year": 2024,
+        "total_accidents": 67526,
+        "fatal_accidents": 17640,
+        "persons_killed": 18449,
+        "persons_injured": 27245
+      },
+      {
+        "year": 2025,
+        "total_accidents": 70916,
+        "fatal_accidents": 17551,
+        "persons_killed": 18274,
+        "persons_injured": 22946
+      }
+    ]
+  },
+  "states": {
+    "states_count": 35,
+    "total_2024_accidents": 481899,
+    "top_states": [
+      {
+        "state": "Tamil Nadu",
+        "accidents_2023": 67213,
+        "accidents_2024": 67526
+      },
+      {
+        "state": "Madhya Pradesh",
+        "accidents_2023": 55327,
+        "accidents_2024": 56669
+      },
+      {
+        "state": "Kerala",
+        "accidents_2023": 48091,
+        "accidents_2024": 48834
+      },
+      {
+        "state": "Uttar Pradesh",
+        "accidents_2023": 44534,
+        "accidents_2024": 46052
+      },
+      {
+        "state": "Karnataka",
+        "accidents_2023": 43440,
+        "accidents_2024": 43062
+      },
+      {
+        "state": "Maharashtra",
+        "accidents_2023": 35243,
+        "accidents_2024": 36118
+      },
+      {
+        "state": "Telangana",
+        "accidents_2023": 22903,
+        "accidents_2024": 25986
+      },
+      {
+        "state": "Rajasthan",
+        "accidents_2023": 24694,
+        "accidents_2024": 24838
+      },
+      {
+        "state": "Andhra Pradesh",
+        "accidents_2023": 19949,
+        "accidents_2024": 19557
+      },
+      {
+        "state": "Gujarat",
+        "accidents_2023": 16349,
+        "accidents_2024": 15588
+      },
+      {
+        "state": "Chhattisgarh",
+        "accidents_2023": 13468,
+        "accidents_2024": 14857
+      },
+      {
+        "state": "West Bengal",
+        "accidents_2023": 13795,
+        "accidents_2024": 13702
+      },
+      {
+        "state": "Odisha",
+        "accidents_2023": 11992,
+        "accidents_2024": 12375
+      },
+      {
+        "state": "Bihar",
+        "accidents_2023": 11014,
+        "accidents_2024": 11610
+      },
+      {
+        "state": "Haryana",
+        "accidents_2023": 10463,
+        "accidents_2024": 9806
+      }
+    ]
+  },
+  "cities": {
+    "cities_count": 50,
+    "total_2024_accidents": 82127,
+    "total_2024_killed": 17186,
+    "top_cities": [
+      {
+        "city": "Delhi",
+        "accidents_2023": 5834,
+        "accidents_2024": 5657,
+        "killed_2024": 1551,
+        "injured_2024": 5224
+      },
+      {
+        "city": "Bengaluru",
+        "accidents_2023": 4974,
+        "accidents_2024": 4769,
+        "killed_2024": 894,
+        "injured_2024": 4022
+      },
+      {
+        "city": "Jabalpur",
+        "accidents_2023": 4205,
+        "accidents_2024": 3928,
+        "killed_2024": 589,
+        "injured_2024": 4720
+      },
+      {
+        "city": "Hyderabad",
+        "accidents_2023": 2943,
+        "accidents_2024": 3785,
+        "killed_2024": 301,
+        "injured_2024": 3393
+      },
+      {
+        "city": "Chennai",
+        "accidents_2023": 3653,
+        "accidents_2024": 3762,
+        "killed_2024": 542,
+        "injured_2024": 3970
+      },
+      {
+        "city": "Indore",
+        "accidents_2023": 3566,
+        "accidents_2024": 3488,
+        "killed_2024": 290,
+        "injured_2024": 2606
+      },
+      {
+        "city": "Mallapuram",
+        "accidents_2023": 3253,
+        "accidents_2024": 3483,
+        "killed_2024": 316,
+        "injured_2024": 3864
+      },
+      {
+        "city": "Kochi",
+        "accidents_2023": 2803,
+        "accidents_2024": 3167,
+        "killed_2024": 172,
+        "injured_2024": 3243
+      },
+      {
+        "city": "Jaipur",
+        "accidents_2023": 2915,
+        "accidents_2024": 3115,
+        "killed_2024": 860,
+        "injured_2024": 2580
+      },
+      {
+        "city": "Bhopal",
+        "accidents_2023": 2906,
+        "accidents_2024": 2900,
+        "killed_2024": 235,
+        "injured_2024": 2223
+      },
+      {
+        "city": "Mumbai",
+        "accidents_2023": 2533,
+        "accidents_2024": 2604,
+        "killed_2024": 370,
+        "injured_2024": 2722
+      },
+      {
+        "city": "Thrissur",
+        "accidents_2023": 2613,
+        "accidents_2024": 2411,
+        "killed_2024": 213,
+        "injured_2024": 2761
+      },
+      {
+        "city": "Khozikode",
+        "accidents_2023": 2194,
+        "accidents_2024": 2357,
+        "killed_2024": 153,
+        "injured_2024": 2487
+      },
+      {
+        "city": "Thiruvanthapuram",
+        "accidents_2023": 2213,
+        "accidents_2024": 2292,
+        "killed_2024": 170,
+        "injured_2024": 2377
+      },
+      {
+        "city": "Raipur",
+        "accidents_2023": 1961,
+        "accidents_2024": 2079,
+        "killed_2024": 594,
+        "injured_2024": 1495
+      }
+    ],
+    "all_cities": [
+      {
+        "city": "Delhi",
+        "accidents_2023": 5834,
+        "accidents_2024": 5657,
+        "killed_2024": 1551,
+        "injured_2024": 5224
+      },
+      {
+        "city": "Bengaluru",
+        "accidents_2023": 4974,
+        "accidents_2024": 4769,
+        "killed_2024": 894,
+        "injured_2024": 4022
+      },
+      {
+        "city": "Jabalpur",
+        "accidents_2023": 4205,
+        "accidents_2024": 3928,
+        "killed_2024": 589,
+        "injured_2024": 4720
+      },
+      {
+        "city": "Hyderabad",
+        "accidents_2023": 2943,
+        "accidents_2024": 3785,
+        "killed_2024": 301,
+        "injured_2024": 3393
+      },
+      {
+        "city": "Chennai",
+        "accidents_2023": 3653,
+        "accidents_2024": 3762,
+        "killed_2024": 542,
+        "injured_2024": 3970
+      },
+      {
+        "city": "Indore",
+        "accidents_2023": 3566,
+        "accidents_2024": 3488,
+        "killed_2024": 290,
+        "injured_2024": 2606
+      },
+      {
+        "city": "Mallapuram",
+        "accidents_2023": 3253,
+        "accidents_2024": 3483,
+        "killed_2024": 316,
+        "injured_2024": 3864
+      },
+      {
+        "city": "Kochi",
+        "accidents_2023": 2803,
+        "accidents_2024": 3167,
+        "killed_2024": 172,
+        "injured_2024": 3243
+      },
+      {
+        "city": "Jaipur",
+        "accidents_2023": 2915,
+        "accidents_2024": 3115,
+        "killed_2024": 860,
+        "injured_2024": 2580
+      },
+      {
+        "city": "Bhopal",
+        "accidents_2023": 2906,
+        "accidents_2024": 2900,
+        "killed_2024": 235,
+        "injured_2024": 2223
+      },
+      {
+        "city": "Mumbai",
+        "accidents_2023": 2533,
+        "accidents_2024": 2604,
+        "killed_2024": 370,
+        "injured_2024": 2722
+      },
+      {
+        "city": "Thrissur",
+        "accidents_2023": 2613,
+        "accidents_2024": 2411,
+        "killed_2024": 213,
+        "injured_2024": 2761
+      },
+      {
+        "city": "Khozikode",
+        "accidents_2023": 2194,
+        "accidents_2024": 2357,
+        "killed_2024": 153,
+        "injured_2024": 2487
+      },
+      {
+        "city": "Thiruvanthapuram",
+        "accidents_2023": 2213,
+        "accidents_2024": 2292,
+        "killed_2024": 170,
+        "injured_2024": 2377
+      },
+      {
+        "city": "Raipur",
+        "accidents_2023": 1961,
+        "accidents_2024": 2079,
+        "killed_2024": 594,
+        "injured_2024": 1495
+      },
+      {
+        "city": "Gwalior",
+        "accidents_2023": 2064,
+        "accidents_2024": 2040,
+        "killed_2024": 351,
+        "injured_2024": 1585
+      },
+      {
+        "city": "Kollam",
+        "accidents_2023": 2136,
+        "accidents_2024": 1984,
+        "killed_2024": 153,
+        "injured_2024": 2180
+      },
+      {
+        "city": "Kolkata",
+        "accidents_2023": 1994,
+        "accidents_2024": 1942,
+        "killed_2024": 191,
+        "injured_2024": 1724
+      },
+      {
+        "city": "Kannur",
+        "accidents_2023": 1636,
+        "accidents_2024": 1718,
+        "killed_2024": 125,
+        "injured_2024": 1991
+      },
+      {
+        "city": "Lucknow",
+        "accidents_2023": 1460,
+        "accidents_2024": 1630,
+        "killed_2024": 576,
+        "injured_2024": 1165
+      },
+      {
+        "city": "Ahmedabad",
+        "accidents_2023": 1767,
+        "accidents_2024": 1586,
+        "killed_2024": 410,
+        "injured_2024": 1269
+      },
+      {
+        "city": "Kanpur",
+        "accidents_2023": 1342,
+        "accidents_2024": 1448,
+        "killed_2024": 560,
+        "injured_2024": 1132
+      },
+      {
+        "city": "Pune",
+        "accidents_2023": 1230,
+        "accidents_2024": 1403,
+        "killed_2024": 345,
+        "injured_2024": 1041
+      },
+      {
+        "city": "Vijaywada city",
+        "accidents_2023": 1522,
+        "accidents_2024": 1343,
+        "killed_2024": 430,
+        "injured_2024": 1156
+      },
+      {
+        "city": "Vizaq",
+        "accidents_2023": 1293,
+        "accidents_2024": 1283,
+        "killed_2024": 346,
+        "injured_2024": 1158
+      },
+      {
+        "city": "Nagpur",
+        "accidents_2023": 1213,
+        "accidents_2024": 1255,
+        "killed_2024": 345,
+        "injured_2024": 1281
+      },
+      {
+        "city": "Allahabad (Prayagraj)",
+        "accidents_2023": 1297,
+        "accidents_2024": 1246,
+        "killed_2024": 547,
+        "injured_2024": 832
+      },
+      {
+        "city": "Agra",
+        "accidents_2023": 1007,
+        "accidents_2024": 1223,
+        "killed_2024": 586,
+        "injured_2024": 984
+      },
+      {
+        "city": "Coimbatore",
+        "accidents_2023": 1161,
+        "accidents_2024": 1176,
+        "killed_2024": 296,
+        "injured_2024": 1052
+      },
+      {
+        "city": "Ghaziabad",
+        "accidents_2023": 991,
+        "accidents_2024": 996,
+        "killed_2024": 381,
+        "injured_2024": 781
+      },
+      {
+        "city": "Meerut",
+        "accidents_2023": 939,
+        "accidents_2024": 911,
+        "killed_2024": 390,
+        "injured_2024": 931
+      },
+      {
+        "city": "Jodhpur",
+        "accidents_2023": 686,
+        "accidents_2024": 750,
+        "killed_2024": 233,
+        "injured_2024": 591
+      },
+      {
+        "city": "Surat",
+        "accidents_2023": 650,
+        "accidents_2024": 659,
+        "killed_2024": 314,
+        "injured_2024": 473
+      },
+      {
+        "city": "Madurai",
+        "accidents_2023": 768,
+        "accidents_2024": 645,
+        "killed_2024": 228,
+        "injured_2024": 468
+      },
+      {
+        "city": "Faridabad",
+        "accidents_2023": 598,
+        "accidents_2024": 592,
+        "killed_2024": 232,
+        "injured_2024": 468
+      },
+      {
+        "city": "Aurangabad",
+        "accidents_2023": 619,
+        "accidents_2024": 582,
+        "killed_2024": 188,
+        "injured_2024": 447
+      },
+      {
+        "city": "Tiruchirapalli",
+        "accidents_2023": 619,
+        "accidents_2024": 563,
+        "killed_2024": 164,
+        "injured_2024": 636
+      },
+      {
+        "city": "Vadodra",
+        "accidents_2023": 566,
+        "accidents_2024": 557,
+        "killed_2024": 183,
+        "injured_2024": 432
+      },
+      {
+        "city": "Varanasi",
+        "accidents_2023": 558,
+        "accidents_2024": 538,
+        "killed_2024": 304,
+        "injured_2024": 362
+      },
+      {
+        "city": "Nashik",
+        "accidents_2023": 481,
+        "accidents_2024": 512,
+        "killed_2024": 197,
+        "injured_2024": 444
+      },
+      {
+        "city": "Kota",
+        "accidents_2023": 592,
+        "accidents_2024": 491,
+        "killed_2024": 117,
+        "injured_2024": 527
+      },
+      {
+        "city": "Asansol Durgapur",
+        "accidents_2023": 500,
+        "accidents_2024": 480,
+        "killed_2024": 305,
+        "injured_2024": 291
+      },
+      {
+        "city": "Ludhiana",
+        "accidents_2023": 504,
+        "accidents_2024": 477,
+        "killed_2024": 375,
+        "injured_2024": 193
+      },
+      {
+        "city": "Patna",
+        "accidents_2023": 322,
+        "accidents_2024": 466,
+        "killed_2024": 249,
+        "injured_2024": 278
+      },
+      {
+        "city": "Srinagar",
+        "accidents_2023": 476,
+        "accidents_2024": 441,
+        "killed_2024": 55,
+        "injured_2024": 516
+      },
+      {
+        "city": "Rajkot",
+        "accidents_2023": 494,
+        "accidents_2024": 416,
+        "killed_2024": 160,
+        "injured_2024": 377
+      },
+      {
+        "city": "Dhanbad",
+        "accidents_2023": 435,
+        "accidents_2024": 349,
+        "killed_2024": 211,
+        "injured_2024": 197
+      },
+      {
+        "city": "Jamshedpur",
+        "accidents_2023": 329,
+        "accidents_2024": 348,
+        "killed_2024": 236,
+        "injured_2024": 217
+      },
+      {
+        "city": "Chandigarh",
+        "accidents_2023": 182,
+        "accidents_2024": 169,
+        "killed_2024": 75,
+        "injured_2024": 133
+      },
+      {
+        "city": "Amritsar",
+        "accidents_2023": 147,
+        "accidents_2024": 111,
+        "killed_2024": 78,
+        "injured_2024": 57
+      }
+    ]
+  },
+  "collision_types": {
+    "collision_types_count": 18,
+    "distribution": [
+      {
+        "collision_type": "Hit from Back",
+        "accidents_2023": 110656,
+        "accidents_2024": 113907,
+        "killed_2024": 37404
+      },
+      {
+        "collision_type": "Head on collision",
+        "accidents_2023": 84348,
+        "accidents_2024": 84429,
+        "killed_2024": 28400
+      },
+      {
+        "collision_type": "Others",
+        "accidents_2023": 71298,
+        "accidents_2024": 79853,
+        "killed_2024": 26282
+      },
+      {
+        "collision_type": "Hit from side",
+        "accidents_2023": 73805,
+        "accidents_2024": 77112,
+        "killed_2024": 21716
+      },
+      {
+        "collision_type": "Hit and Run",
+        "accidents_2023": 68783,
+        "accidents_2024": 68584,
+        "killed_2024": 34030
+      },
+      {
+        "collision_type": "Run off Road",
+        "accidents_2023": 21527,
+        "accidents_2024": 19082,
+        "killed_2024": 8917
+      },
+      {
+        "collision_type": "Vehicle overturn",
+        "accidents_2023": 18905,
+        "accidents_2024": 17296,
+        "killed_2024": 8419
+      },
+      {
+        "collision_type": "Fixed object",
+        "accidents_2023": 17451,
+        "accidents_2024": 16246,
+        "killed_2024": 7521
+      },
+      {
+        "collision_type": "With parked Vehicle",
+        "accidents_2023": 13810,
+        "accidents_2024": 11198,
+        "killed_2024": 4486
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 23,
+        "accidents_2024": 23,
+        "killed_2024": 21
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 17,
+        "accidents_2024": 17,
+        "killed_2024": 16
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 14,
+        "accidents_2024": 16,
+        "killed_2024": 14
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 15,
+        "accidents_2024": 15,
+        "killed_2024": 12
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 14,
+        "accidents_2024": 14,
+        "killed_2024": 19
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 4,
+        "accidents_2024": 3,
+        "killed_2024": 5
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 3,
+        "accidents_2024": 3,
+        "killed_2024": 4
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 3,
+        "accidents_2024": 3,
+        "killed_2024": 4
+      },
+      {
+        "collision_type": "% share",
+        "accidents_2023": 2,
+        "accidents_2024": 2,
+        "killed_2024": 2
+      }
+    ]
+  },
+  "highway": {
+    "raw_records": 8116,
+    "unique_records": 4053,
+    "duplicates_removed": 4063,
+    "chainage_min_km": 0.2,
+    "chainage_max_km": 741.395,
+    "hourly_distribution": [
+      {
+        "hour": 0,
+        "count": 160
+      },
+      {
+        "hour": 1,
+        "count": 162
+      },
+      {
+        "hour": 2,
+        "count": 112
+      },
+      {
+        "hour": 3,
+        "count": 116
+      },
+      {
+        "hour": 4,
+        "count": 133
+      },
+      {
+        "hour": 5,
+        "count": 177
+      },
+      {
+        "hour": 6,
+        "count": 146
+      },
+      {
+        "hour": 7,
+        "count": 162
+      },
+      {
+        "hour": 8,
+        "count": 156
+      },
+      {
+        "hour": 9,
+        "count": 164
+      },
+      {
+        "hour": 10,
+        "count": 190
+      },
+      {
+        "hour": 11,
+        "count": 192
+      },
+      {
+        "hour": 12,
+        "count": 189
+      },
+      {
+        "hour": 13,
+        "count": 156
+      },
+      {
+        "hour": 14,
+        "count": 160
+      },
+      {
+        "hour": 15,
+        "count": 160
+      },
+      {
+        "hour": 16,
+        "count": 213
+      },
+      {
+        "hour": 17,
+        "count": 184
+      },
+      {
+        "hour": 18,
+        "count": 179
+      },
+      {
+        "hour": 19,
+        "count": 215
+      },
+      {
+        "hour": 20,
+        "count": 194
+      },
+      {
+        "hour": 21,
+        "count": 168
+      },
+      {
+        "hour": 22,
+        "count": 176
+      },
+      {
+        "hour": 23,
+        "count": 189
+      }
+    ],
+    "daily_distribution": [
+      {
+        "day_of_week": 1,
+        "count": 554
+      },
+      {
+        "day_of_week": 2,
+        "count": 517
+      },
+      {
+        "day_of_week": 3,
+        "count": 542
+      },
+      {
+        "day_of_week": 4,
+        "count": 621
+      },
+      {
+        "day_of_week": 5,
+        "count": 595
+      },
+      {
+        "day_of_week": 6,
+        "count": 626
+      },
+      {
+        "day_of_week": 7,
+        "count": 598
+      }
+    ],
+    "monthly_distribution": [
+      {
+        "month": 1,
+        "count": 322
+      },
+      {
+        "month": 2,
+        "count": 271
+      },
+      {
+        "month": 3,
+        "count": 310
+      },
+      {
+        "month": 4,
+        "count": 336
+      },
+      {
+        "month": 5,
+        "count": 366
+      },
+      {
+        "month": 6,
+        "count": 481
+      },
+      {
+        "month": 7,
+        "count": 427
+      },
+      {
+        "month": 8,
+        "count": 292
+      },
+      {
+        "month": 9,
+        "count": 367
+      },
+      {
+        "month": 10,
+        "count": 309
+      },
+      {
+        "month": 11,
+        "count": 281
+      },
+      {
+        "month": 12,
+        "count": 291
+      }
+    ],
+    "severity_distribution": [
+      {
+        "severity_code": 1,
+        "count": 352
+      },
+      {
+        "severity_code": 2,
+        "count": 1450
+      },
+      {
+        "severity_code": 3,
+        "count": 1542
+      },
+      {
+        "severity_code": 4,
+        "count": 709
+      }
+    ],
+    "top_chainage_sections": [
+      {
+        "section_start_km": 495.0,
+        "section_label": "495-500 km",
+        "count": 261
+      },
+      {
+        "section_start_km": 490.0,
+        "section_label": "490-495 km",
+        "count": 206
+      },
+      {
+        "section_start_km": 500.0,
+        "section_label": "500-505 km",
+        "count": 129
+      },
+      {
+        "section_start_km": 185.0,
+        "section_label": "185-190 km",
+        "count": 119
+      },
+      {
+        "section_start_km": 175.0,
+        "section_label": "175-180 km",
+        "count": 119
+      },
+      {
+        "section_start_km": 485.0,
+        "section_label": "485-490 km",
+        "count": 110
+      },
+      {
+        "section_start_km": 225.0,
+        "section_label": "225-230 km",
+        "count": 109
+      },
+      {
+        "section_start_km": 505.0,
+        "section_label": "505-510 km",
+        "count": 105
+      },
+      {
+        "section_start_km": 210.0,
+        "section_label": "210-215 km",
+        "count": 93
+      },
+      {
+        "section_start_km": 220.0,
+        "section_label": "220-225 km",
+        "count": 93
+      }
+    ]
+  }
+}
