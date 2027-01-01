@@ -12,8 +12,8 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
-from database import get_db
-from models import Prediction
+from ..database import get_db
+from ..models import Prediction
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 SAVED_MODELS_DIR = PROJECT_ROOT / "ml_engine" / "saved_models"

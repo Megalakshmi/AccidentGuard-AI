@@ -4,12 +4,12 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from database import init_db
-from routes.analytics import router as analytics_router
-from routes.cities import router as cities_router
-from routes.datasets import router as datasets_router
-from routes.hotspots import router as hotspots_router
-from routes.predictions import router as predictions_router
+from .database import init_db
+from .routes.analytics import router as analytics_router
+from .routes.cities import router as cities_router
+from .routes.datasets import router as datasets_router
+from .routes.hotspots import router as hotspots_router
+from .routes.predictions import router as predictions_router
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
 
