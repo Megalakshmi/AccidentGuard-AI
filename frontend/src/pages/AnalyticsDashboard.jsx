@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import axios from 'axios'
+import { api } from '../services/api'
 import {
   Bar,
   BarChart,
@@ -13,8 +13,6 @@ import {
 } from 'recharts'
 import { Activity, AlertTriangle, MapPin, TrendingUp } from 'lucide-react'
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
-
 export default function AnalyticsDashboard() {
   const [summary, setSummary] = useState(null)
   const [trends, setTrends] = useState(null)
@@ -23,14 +21,14 @@ export default function AnalyticsDashboard() {
 
   useEffect(() => {
     Promise.all([
-      axios.get(`${API_BASE}/analytics/summary`),
-      axios.get(`${API_BASE}/analytics/trends`),
-      axios.get(`${API_BASE}/analytics/highway`),
+      api.getAnalyticsSummary(),
+      api.getAnalyticsTrends(),
+      api.getHighwayAnalytics(),
     ])
-      .then(([sRes, tRes, hRes]) => {
-        setSummary(sRes.data)
-        setTrends(tRes.data)
-        setHighway(hRes.data)
+      .then(([sData, tData, hData]) => {
+        setSummary(sData)
+        setTrends(tData)
+        setHighway(hData)
       })
       .catch(() => setError('Failed to load analytics from backend API.'))
   }, [])

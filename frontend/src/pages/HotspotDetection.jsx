@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import axios from 'axios'
+import { api } from '../services/api'
 import {
   Bar,
   BarChart,
@@ -10,8 +10,6 @@ import {
   YAxis,
 } from 'recharts'
 import { Flame, Info } from 'lucide-react'
-
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
 
 const RISK_BADGE = {
   CRITICAL: 'bg-rose-500/20 text-rose-300 border-rose-500/40',
@@ -24,7 +22,7 @@ export default function HotspotDetection() {
   const [data, setData] = useState(null)
 
   useEffect(() => {
-    axios.get(`${API_BASE}/hotspots`).then((res) => setData(res.data)).catch(() => {})
+    api.getHotspots().then(setData).catch(() => {})
   }, [])
 
   return (

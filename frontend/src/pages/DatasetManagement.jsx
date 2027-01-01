@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import axios from 'axios'
+import { api } from '../services/api'
 import {
   AlertTriangle,
   CheckCircle2,
@@ -7,8 +7,6 @@ import {
   FileSpreadsheet,
   Upload,
 } from 'lucide-react'
-
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
 
 function formatBytes(bytes) {
   if (!bytes && bytes !== 0) return '0 B'
@@ -31,8 +29,8 @@ export default function DatasetManagement() {
 
   const fetchDatasets = async () => {
     try {
-      const res = await axios.get(`${API_BASE}/datasets`)
-      const list = res.data.datasets || []
+      const data = await api.getDatasets()
+      const list = data.datasets || []
       setDatasets(list)
       if (list.length > 0 && !selected) {
         setSelected(list[0])
@@ -58,11 +56,9 @@ export default function DatasetManagement() {
     formData.append('file', file)
 
     try {
-      const res = await axios.post(`${API_BASE}/datasets/upload`, formData, {
-        headers: { 'Content-Type': 'multipart/form-data' },
-      })
-      setStatusMsg(res.data.message || 'Dataset uploaded successfully.')
-      setSelected(res.data.dataset)
+      const data = await api.uploadDataset(formData)
+      setStatusMsg(data.message || 'Dataset uploaded successfully.')
+      setSelected(data.dataset)
       await fetchDatasets()
     } catch (err) {
       setErrorMsg(err.response?.data?.detail || 'Upload failed. Please check the file format.')
